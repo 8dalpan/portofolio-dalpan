@@ -1,0 +1,205 @@
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #090514;
+        color: #f8fafc;
+      }
+
+      /* Navbar Cyberpunk */
+      .navbar-cyber {
+        background: rgba(13, 8, 30, 0.9);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(192, 38, 211, 0.4);
+        box-shadow: 0 4px 20px rgba(168, 85, 247, 0.25);
+      }
+
+      .navbar-brand {
+        font-family: 'Orbitron', sans-serif;
+        letter-spacing: 1px;
+        color: #38bdf8 !important;
+        text-shadow: 0 0 10px rgba(56, 189, 248, 0.7);
+      }
+
+      .nav-link {
+        color: #cbd5e1 !important;
+        transition: color 0.3s ease, text-shadow 0.3s ease;
+      }
+
+      .nav-link:hover,
+      .nav-link.active {
+        color: #e879f9 !important;
+        text-shadow: 0 0 10px rgba(232, 121, 249, 0.8);
+      }
+
+      /* Jumbotron Cyberpunk */
+      .jumbotron {
+        padding-top: 6rem;
+        background: radial-gradient(circle at top center, #2e1065 0%, #0f0722 65%, #090514 100%);
+        overflow: hidden;
+      }
+
+      .cyber-title {
+        font-family: 'Orbitron', sans-serif;
+        letter-spacing: 1.5px;
+        color: #ffffff;
+        text-shadow: 0 0 15px rgba(168, 85, 247, 0.75);
+      }
+
+      .cyber-subtitle {
+        color: #22d3ee;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        text-shadow: 0 0 10px rgba(34, 211, 238, 0.6);
+      }
+
+      /* Foto Bulat Sempurna dengan Neon Glow */
+      .profile-img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        background-color: #1e1b4b;
+        border: 3px solid #d946ef;
+        box-shadow: 0 0 25px rgba(217, 70, 239, 0.65), 0 0 45px rgba(34, 211, 238, 0.35);
+      }
+
+      /* SVG Wave Rapi & Presisi */
+      .cyber-wave {
+        display: block;
+        width: 100%;
+        height: 110px;
+        margin-top: 2rem;
+        filter: drop-shadow(0 -6px 10px rgba(217, 70, 239, 0.45));
+      }
+
+      /* About Section Cyberpunk */
+      #about {
+        padding: 5rem 0;
+        background-color: #090514;
+      }
+
+      .section-title {
+        font-family: 'Orbitron', sans-serif;
+        letter-spacing: 1.5px;
+        color: #ffffff;
+        text-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+      }
+
+      .section-line {
+        width: 80px;
+        height: 3px;
+        margin: 0.75rem auto 2.5rem;
+        background: linear-gradient(90deg, #22d3ee, #d946ef);
+        box-shadow: 0 0 10px rgba(217, 70, 239, 0.8);
+      }
+
+      .about-card {
+        background: rgba(23, 11, 59, 0.45);
+        border: 1px solid rgba(217, 70, 239, 0.35);
+        border-radius: 1rem;
+        padding: 2rem;
+        box-shadow: 0 0 25px rgba(139, 92, 246, 0.15);
+        transition: transform 0.3s ease, border-color 0.3s ease;
+      }
+
+      .about-card:hover {
+        transform: translateY(-4px);
+        border-color: #22d3ee;
+      }
+
+      .cyber-badge {
+        display: inline-block;
+        padding: 0.35rem 0.85rem;
+        margin: 0.25rem;
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: #22d3ee;
+        background: rgba(34, 211, 238, 0.1);
+        border: 1px solid rgba(34, 211, 238, 0.4);
+        border-radius: 999px;
+      }
+/* Project Section Cyberpunk */
+#project {
+  padding: 5rem 0;
+  background: radial-gradient(circle at bottom center, #1b0b3b 0%, #090514 75%);
+}
+
+.project-card {
+  background: rgba(23, 11, 59, 0.5) !important;
+  border: 1px solid rgba(217, 70, 239, 0.35) !important;
+  border-radius: 1rem !important;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.15);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #22d3ee !important;
+  box-shadow: 0 0 25px rgba(34, 211, 238, 0.3);
+}
+
+.project-img {
+  height: 190px;
+  object-fit: cover;
+  background-color: #140a2e;
+  border-bottom: 1px solid rgba(217, 70, 239, 0.3);
+}
+/* Contact Section Cyberpunk */
+#contact {
+  padding: 5rem 0;
+  background-color: #090514;
+}
+
+.contact-card {
+  background: rgba(23, 11, 59, 0.5);
+  border: 1px solid rgba(217, 70, 239, 0.35);
+  border-radius: 1rem;
+  padding: 2.25rem;
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.15);
+}
+
+.cyber-input {
+  background-color: rgba(13, 8, 30, 0.85) !important;
+  border: 1px solid rgba(34, 211, 238, 0.4) !important;
+  color: #f8fafc !important;
+  border-radius: 0.6rem;
+  padding: 0.7rem 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cyber-input::placeholder {
+  color: #64748b;
+}
+
+.cyber-input:focus {
+  border-color: #e879f9 !important;
+  box-shadow: 0 0 12px rgba(232, 121, 249, 0.5) !important;
+}
+
+.btn-cyber {
+  background: linear-gradient(90deg, #9333ea, #06b6d4);
+  border: none;
+  color: #ffffff;
+  border-radius: 0.6rem;
+  letter-spacing: 1px;
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-cyber:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 22px rgba(34, 211, 238, 0.75);
+}
+
+/* Footer Cyberpunk */
+.cyber-footer {
+  padding: 2rem 0;
+  background-color: #06030e;
+  border-top: 1px solid rgba(217, 70, 239, 0.35);
+  box-shadow: 0 -4px 20px rgba(168, 85, 247, 0.15);
+}
